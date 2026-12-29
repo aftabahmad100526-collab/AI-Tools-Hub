@@ -26,6 +26,7 @@ const TOOLS = [
 
   { name: "Runway", cat: "Video", price: "Freemium", url: "https://runwayml.com", desc: "Create and edit video clips with text and image prompts." },
   { name: "Pika", cat: "Video", price: "Freemium", url: "https://pika.art", desc: "Turn text or images into short animated videos." },
+  { name: "LobbyClip", cat: "Video", price: "Paid", url: "https://www.lobbyclip.com/", desc: "Combines two photos into hotel-lobby duo videos; free layout previews and paid MP4 generation." },
   { name: "CapCut", cat: "Video", price: "Freemium", url: "https://www.capcut.com", desc: "Video editor with auto-captions and AI effects." },
 
   { name: "ElevenLabs", cat: "Audio", price: "Freemium", featured: true, url: "https://elevenlabs.io", desc: "Realistic text-to-speech and voice generation." },
