@@ -15,3 +15,4 @@ A collection of 50+ AI tools for productivity, coding, writing, image, audio, vi
 - Midjourney - midjourney.com
 - Canva AI - canva.com
 - Runway - runwayml.com
+- [LobbyClip](https://www.lobbyclip.com/) - Two-photo hotel-lobby duo videos; free layout previews and paid MP4 generation.
